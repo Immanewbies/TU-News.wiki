@@ -13,7 +13,7 @@
 - func เพิ่ม News/Events ลงไปใน server
 - func แก้ไข News/Events ที่มีการเพิ่มลงไปใน server
 
-## agile process ใน Sprint 3
+## Agile process ใน Sprint 3
 แบ่งเป็น 2 part
 ### Sprint 3 Part 1 (ช่วง 25 ตุลา - 8 พฤจิกา) 2 สัปดาห์
 - มี meeting: สรุปงานใน Sprint 3 Part1 ว่าต้องทำอะไรบ้าง พร้อมกับแบ่งงาน
