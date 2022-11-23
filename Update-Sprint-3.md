@@ -6,10 +6,21 @@
 ## Task ที่ทำใน Sprint 3
 
 - func โชว์ News/Events ในหน้าหลัก เป็นรูปแบบของการ์ด
+- func โชว์ News/Events ในหน้าหลักของ Admin เป็นรูปแบบของการ์ด
 - func ดูรายละเอียดของ News/Events
 - func ดู News/Events ทั้งหมดแบบแยก Category News/Events
+- func ดู News/Events ทั้งหมดแบบแยก Category News/Events ของ Admin
 - func เพิ่ม News/Events ลงไปใน server
 - func แก้ไข News/Events ที่มีการเพิ่มลงไปใน server
+
+## agile process ใน Sprint 3
+แบ่งเป็น 2 part
+### Sprint 3 Part 1 (ช่วง 25 ตุลา - 8 พฤจิกา) 2 สัปดาห์
+- มี meeting: สรุปงานใน Sprint 3 Part1 ว่าต้องทำอะไรบ้าง พร้อมกับแบ่งงาน
+- 
+### Sprint 3 Part 2 (ช่วง 8 พฤจิกา - 22 พฤจิกา) 2 สัปดาห์
+- มี meeting: สรุปงานใน Sprint 3 Part2 ว่าต้องทำอะไรบ้าง พร้อมกับแบ่งงาน
+-
 
 ## Automate Test
 
