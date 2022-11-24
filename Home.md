@@ -12,4 +12,5 @@
 # Automatic Install
 
 1. Install docker
-2. sudo docker run immanewbies/tu-news:1.0 //constrain: this command base on amazonlinux in the other side can use without sudo
+2. sudo docker run immanewbies/tu-news:1.0 
+//constrain: this command base on amazonlinux in the other side can use without sudo
